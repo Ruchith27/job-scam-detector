@@ -1,0 +1,9 @@
+fastapi[standard]
+pydantic
+sqlalchemy
+passlib[bcrypt]
+pyjwt
+sentence-transformers
+transformers
+torch
+uvicorn
